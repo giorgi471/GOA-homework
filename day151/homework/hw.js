@@ -101,7 +101,7 @@ for (let key in player) {
 console.log(sum)
 
 // 4
-let min = Infinity
+let min = 1000
 
 for (let key in player) {
     if (typeof player[key] == "number") {
