@@ -264,7 +264,7 @@ for (let key in data) {
 console.log(sum)
 
 // 4
-max = -Infinity
+max = -10000
 
 for (let key in data) {
     if (typeof data[key] == "number") {
@@ -277,7 +277,7 @@ for (let key in data) {
 console.log(max)
 
 // 5
-min = Infinity
+min = 100000
 
 for (let key in data) {
     if (typeof data[key] == "number") {
